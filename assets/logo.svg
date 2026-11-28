@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="samepage logo: two pages, one behind the other, and the front one carries an equals sign">
+  <title>samepage</title>
+  <!-- The other machine's copy, just behind -->
+  <g transform="rotate(7 512 512)">
+    <rect x="224" y="96" width="660" height="760" rx="56" fill="#2F6FD6"/>
+  </g>
+  <g transform="rotate(-4 512 512)">
+    <!-- This machine's page; its bottom-right corner lifts, like the handoff note -->
+    <path d="M196 168 H808 a56 56 0 0 1 56 56 V716 L688 892 H196 a56 56 0 0 1 -56 -56 V224 a56 56 0 0 1 56 -56 Z" fill="#8CC2FF"/>
+    <path d="M864 716 L688 892 V772 a56 56 0 0 1 56 -56 Z" fill="#1B4A9C"/>
+    <!-- Same page: an equals sign -->
+    <rect x="292" y="392" width="420" height="80" rx="40" fill="#15171C"/>
+    <rect x="292" y="556" width="420" height="80" rx="40" fill="#15171C"/>
+  </g>
+</svg>

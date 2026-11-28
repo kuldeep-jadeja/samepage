@@ -1,0 +1,71 @@
+/* Shared tokens for the README artwork. Rendered by tools/render_assets.py.
+   Same system as the handoff plugin; the accent is a blue page instead of a yellow note. */
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu+Sans:wght@400..800&family=Ubuntu+Sans+Mono:wght@400..700&display=block");
+
+:root {
+  --ground: #F5F5F0;
+  --ink: #15171C;
+  --ink-soft: #4A4E57;
+  --step: #E9E9E2;
+  --card: #FFFFFF;
+  --line: #D9D9D0;
+  --page: #8CC2FF;
+  --page-under: #1B4A9C;
+  --page-ink: #15171C;
+  --accent: #2F6FD6;
+  --ok: #1F9D61;
+  --sans: "Ubuntu Sans", "Ubuntu", system-ui, sans-serif;
+  --mono: "Ubuntu Sans Mono", "Ubuntu Mono", ui-monospace, monospace;
+}
+:root[data-theme="dark"] {
+  --ground: #0D1117;
+  --ink: #F0F0EA;
+  --ink-soft: #A9ADB5;
+  --step: #161B22;
+  --card: #161B22;
+  --line: #30363D;
+  --accent: #8CC2FF;
+  --ok: #3FCB86;
+}
+* { box-sizing: border-box; margin: 0; }
+html, body { background: var(--ground); color: var(--ink); font-family: var(--sans); }
+body { -webkit-font-smoothing: antialiased; }
+
+/* The page: what every machine has the same copy of */
+.page {
+  position: relative;
+  background: var(--page);
+  color: var(--page-ink);
+  border-radius: 14px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 48px), calc(100% - 48px) 100%, 0 100%);
+  font-family: var(--mono);
+}
+.page::after {
+  content: "";
+  position: absolute; right: 0; bottom: 0;
+  width: 48px; height: 48px;
+  background: var(--page-under);
+  clip-path: polygon(100% 0, 0 100%, 0 12px, 12px 0);
+}
+.page .h1 { font-weight: 700; }
+.page .meta { opacity: .7; }
+
+/* A machine: a window with a title bar */
+.machine {
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.machine .bar {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 18px; border-bottom: 2px solid var(--line);
+  font-size: 17px; font-weight: 650; letter-spacing: -0.005em;
+}
+.machine .bar i { width: 11px; height: 11px; border-radius: 50%; background: var(--line); display: inline-block; }
+.machine .bar .tag {
+  margin-left: auto; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+  padding: 4px 10px; border-radius: 999px; background: var(--step); color: var(--ink-soft);
+}
+.machine .bar .tag.primary { background: var(--accent); color: var(--ground); }
+.machine .body { padding: 20px; }

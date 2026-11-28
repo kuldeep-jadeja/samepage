@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "samepage",
+  "description": "Sync Claude Code memory, settings and skills across your machines.",
+  "owner": {
+    "name": "Kuldeep Jadeja",
+    "url": "https://github.com/kuldeep-jadeja"
+  },
+  "plugins": [
+    {
+      "name": "samepage",
+      "source": "./",
+      "description": "Keep Claude Code the same on every machine: memory, handoffs, settings, skills and CLAUDE.md sync through a private git repo you own.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

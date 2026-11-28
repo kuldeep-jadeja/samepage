@@ -1,0 +1,21 @@
+{
+  "name": "samepage",
+  "version": "1.0.0",
+  "description": "Keep Claude Code the same on every machine: memory, handoffs, settings, skills and CLAUDE.md sync through a private git repo you own.",
+  "author": {
+    "name": "Kuldeep Jadeja",
+    "url": "https://github.com/kuldeep-jadeja"
+  },
+  "homepage": "https://github.com/kuldeep-jadeja/samepage",
+  "repository": "https://github.com/kuldeep-jadeja/samepage",
+  "license": "MIT",
+  "keywords": [
+    "sync",
+    "memory",
+    "settings",
+    "multi-machine",
+    "dotfiles",
+    "handoff"
+  ],
+  "hooks": "./hooks/hooks.json"
+}
